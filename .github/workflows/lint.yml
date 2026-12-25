@@ -16,7 +16,7 @@ on:
 jobs:
   yaml-lint:
     name: Lint yaml files
-    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-yaml-lint.yaml@7d266621e5e67d233ee56ef5e0ec729fe1d44413 # v2.0.0
+    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-yaml-lint.yaml@27ec1fc04fac8e0e7fcc1c57094575fa1ca34eec # v2.2.0
     with:
       runs-on: ghr-create-os-user-in-cluster
       environment-name: k8s
@@ -29,7 +29,7 @@ jobs:
 
   ansible-lint:
     name: Lint ansible code
-    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-ansible-lint.yaml@7d266621e5e67d233ee56ef5e0ec729fe1d44413 # v2.0.0
+    uses: stuttgart-things/github-workflow-templates/.github/workflows/call-ansible-lint.yaml@27ec1fc04fac8e0e7fcc1c57094575fa1ca34eec # v2.2.0
     with:
       runs-on: ghr-create-os-user-in-cluster
       environment-name: k8s
